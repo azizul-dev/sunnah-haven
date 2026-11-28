@@ -39,7 +39,7 @@ export default function Hero() {
                   alt={slide.title}
                   sizes="(min-width: 768px) 420px, 90vw"
                   priority={index === 0}
-                  className="h-80 w-full max-w-sm shadow-[0_0_50px_rgba(201,162,75,0.35)] sm:h-[26rem] md:h-[30rem] md:max-w-md"
+                  className="h-56 w-full max-w-[15rem] shadow-[0_0_50px_rgba(201,162,75,0.35)] sm:h-[26rem] sm:max-w-sm md:h-[30rem] md:max-w-md"
                 >
                   <ProductIcon category={slide.category} size={120} />
                 </ArchImage>
